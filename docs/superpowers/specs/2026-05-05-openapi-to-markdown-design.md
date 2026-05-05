@@ -47,6 +47,8 @@ output/{system_name}/
 
 ## File Content Formats
 
+All `@file.md` references use paths relative to the file they appear in. For example, `index.md` uses `@endpoints/GET_users.md`, while `tags/users.md` uses `@../endpoints/GET_users.md`.
+
 ### `index.md` — System Overview
 
 ````markdown
